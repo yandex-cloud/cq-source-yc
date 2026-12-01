@@ -14,7 +14,9 @@ func KafkaClusters() *schema.Table {
 		Description: `https://cloud.yandex.ru/docs/managed-kafka/api-ref/grpc/cluster_service#Cluster1`,
 		Multiplex:   client.FolderMultiplex(client.ServiceMDBKafka),
 		Resolver:    fetchKafkaClusters,
-		Transform:   client.TransformWithStruct(&kafka.Cluster{}, client.PrimaryKeyIdTransformer),
+		// List omits Config and Monitoring, so each cluster is re-fetched with Get.
+		PreResourceResolver: getKafkaCluster,
+		Transform:           client.TransformWithStruct(&kafka.Cluster{}, client.PrimaryKeyIdTransformer),
 		Columns: schema.ColumnList{
 			client.CloudIdColumn,
 		},
@@ -32,4 +34,18 @@ func fetchKafkaClusters(ctx context.Context, meta schema.ClientMeta, _ *schema.R
 	}
 
 	return it.Error()
+}
+
+func getKafkaCluster(ctx context.Context, meta schema.ClientMeta, resource *schema.Resource) error {
+	c := meta.(*client.Client)
+
+	cluster, err := c.SDK.MDB().Kafka().Cluster().Get(ctx, &kafka.GetClusterRequest{
+		ClusterId: resource.Item.(*kafka.Cluster).Id,
+	})
+	if err != nil {
+		return err
+	}
+
+	resource.SetItem(cluster)
+	return nil
 }
