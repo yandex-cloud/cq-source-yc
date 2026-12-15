@@ -5,7 +5,7 @@ This table shows data for YC Key Management Service Asymmetric Keys.
 https://yandex.cloud/ru/docs/kms/api-ref/grpc/asymmetric_encryption_key_service#AsymmetricEncryptionKey2
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_kms_asymmetric_keys:

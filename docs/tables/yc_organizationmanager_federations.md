@@ -5,6 +5,7 @@ This table shows data for YC Cloud Organization Federations.
 https://yandex.cloud/ru/docs/organization/saml/api-ref/grpc/Federation/list#yandex.cloud.organizationmanager.v1.saml.Federation
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

@@ -5,6 +5,7 @@ This table shows data for YC Baremetal VRFs.
 https://yandex.cloud/docs/baremetal/api-ref/grpc/Vrf/list#yandex.cloud.baremetal.v2.Vrf
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

@@ -71,6 +71,7 @@ const (
 	ServiceAIFiles      Service = "ai-files"
 	ServiceAITuning     Service = "fomo-tuning"
 	ServiceCIC          Service = "cic"
+	ServiceCloudRouter  Service = "cloudrouter"
 
 	// ServiceDataLens is not a gRPC service and so never appears in discovery.
 	// Its availability is pinned to the region instead, see serviceAvailable.

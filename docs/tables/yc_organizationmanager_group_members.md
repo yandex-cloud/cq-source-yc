@@ -5,7 +5,7 @@ This table shows data for YC Cloud Organization Group Members.
 https://yandex.cloud/ru/docs/organization/api-ref/grpc/Group/listMembers#yandex.cloud.organizationmanager.v1.GroupMember
 
 The composite primary key for this table is (**id**, **subject_id**).
-
+The following fields are used to calculate the value of `_cq_id`: (**id**, **subject_id**).
 ## Relations
 
 This table depends on [yc_organizationmanager_groups](yc_organizationmanager_groups.md).

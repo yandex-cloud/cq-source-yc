@@ -3,7 +3,7 @@
 This table shows data for YC Kubernetes Nodes.
 
 The primary key for this table is **cloud_status_id**.
-
+The following field is used to calculate the value of `_cq_id`: **cloud_status_id**.
 ## Relations
 
 This table depends on [yc_kubernetes_node_groups](yc_kubernetes_node_groups.md).

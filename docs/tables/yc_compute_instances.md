@@ -5,6 +5,7 @@ This table shows data for YC Compute Instances.
 https://cloud.yandex.ru/docs/compute/api-ref/grpc/instance_service#Instance
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

@@ -5,7 +5,7 @@ This table shows data for YC VPC Used Addresses.
 https://yandex.cloud/ru/docs/vpc/api-ref/grpc/Subnet/listUsedAddresses#yandex.cloud.vpc.v1.UsedAddress
 
 The composite primary key for this table is (**subnet_id**, **address**).
-
+The following fields are used to calculate the value of `_cq_id`: (**subnet_id**, **address**).
 ## Relations
 
 This table depends on [yc_vpc_subnets](yc_vpc_subnets.md).

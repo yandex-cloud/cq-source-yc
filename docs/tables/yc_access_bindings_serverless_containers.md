@@ -3,7 +3,7 @@
 This table shows data for YC Access Bindings Serverless Containers.
 
 The composite primary key for this table is (**id**, **role_id**, **subject**).
-
+The following fields are used to calculate the value of `_cq_id`: (**id**, **role_id**, **subject**).
 ## Relations
 
 This table depends on [yc_serverless_containers_containers](yc_serverless_containers_containers.md).
@@ -17,3 +17,4 @@ This table depends on [yc_serverless_containers_containers](yc_serverless_contai
 |id (PK)|`utf8`|
 |role_id (PK)|`utf8`|
 |subject (PK)|`json`|
+|cel_expression|`utf8`|

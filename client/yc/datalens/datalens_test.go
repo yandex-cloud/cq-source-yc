@@ -42,7 +42,7 @@ func TestGetEntries(t *testing.T) {
 		var args GetEntriesV2Args
 		require.NoError(t, json.NewDecoder(r.Body).Decode(&args))
 		require.NotNil(t, args.Scope)
-		assert.Equal(t, EntryScopeConnection, *args.Scope)
+		assert.Equal(t, GetEntriesV2ArgsScopeConnection, *args.Scope)
 		token := ""
 		if args.PageToken != nil {
 			token = *args.PageToken
@@ -63,7 +63,7 @@ func TestGetEntries(t *testing.T) {
 		_, _ = w.Write([]byte(`{"entries": []}`))
 	}))
 
-	scope := EntryScopeConnection
+	scope := GetEntriesV2ArgsScopeConnection
 	entries, next, err := c.GetEntries(context.Background(), "org-id", GetEntriesV2Args{Scope: &scope})
 	require.NoError(t, err)
 	assert.Equal(t, "page2", next)

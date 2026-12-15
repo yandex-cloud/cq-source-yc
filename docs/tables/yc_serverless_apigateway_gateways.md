@@ -5,7 +5,7 @@ This table shows data for YC Serverless API Gateway Gateways.
 https://cloud.yandex.ru/docs/api-gateway/apigateway/api-ref/grpc/apigateway_service#ApiGateway1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_serverless_apigateway_gateways:

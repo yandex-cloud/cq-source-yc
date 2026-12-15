@@ -5,6 +5,7 @@ This table shows data for YC Resource Manager Clouds.
 https://cloud.yandex.ru/docs/resource-manager/api-ref/grpc/cloud_service#Cloud1
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

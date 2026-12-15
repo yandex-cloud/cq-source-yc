@@ -20,6 +20,7 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"strings"
 )
 
 const specFile = "openapi.json"
@@ -41,12 +42,23 @@ func main() {
 	}
 	defer func() { _ = os.Remove(tmp) }()
 
-	cmd := exec.Command("go", "tool", "oapi-codegen", "--config", "oapi-codegen.yaml", tmp)
+	cmd := goCommand("tool", "oapi-codegen", "--config", "oapi-codegen.yaml", tmp)
 	cmd.Stdout = os.Stdout
 	cmd.Stderr = os.Stderr
 	if err := cmd.Run(); err != nil {
 		log.Fatalf("oapi-codegen: %v", err)
 	}
+}
+
+// goCommand runs the go command named by $GO (the Makefile exports its GO,
+// which may hold several words, e.g. "ya tool go"), falling back to go from
+// PATH.
+func goCommand(args ...string) *exec.Cmd {
+	argv := strings.Fields(os.Getenv("GO"))
+	if len(argv) == 0 {
+		argv = []string{"go"}
+	}
+	return exec.Command(argv[0], append(argv[1:], args...)...)
 }
 
 func downgradeTo30(raw []byte) ([]byte, error) {

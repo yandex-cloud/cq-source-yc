@@ -3,6 +3,7 @@
 This table shows data for YC Object Storage Buckets.
 
 The primary key for this table is **resource_id**.
+The following field is used to calculate the value of `_cq_id`: **resource_id**.
 
 ## Columns
 

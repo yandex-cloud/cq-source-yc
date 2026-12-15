@@ -5,7 +5,7 @@ This table shows data for YC DNS Zones.
 https://cloud.yandex.ru/docs/dns/api-ref/grpc/dns_zone_service#DnsZone1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_dns_zones:

@@ -5,7 +5,7 @@ This table shows data for YC IAM API Keys.
 https://cloud.yandex.ru/docs/iam/api-ref/grpc/api_key_service#ApiKey
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 This table depends on [yc_iam_service_accounts](yc_iam_service_accounts.md).

@@ -5,7 +5,7 @@ This table shows data for YC Managed Service for Redis Clusters.
 https://cloud.yandex.ru/docs/managed-mongodb/api-ref/grpc/cluster_service#Cluster1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_mdb_redis_clusters:
@@ -41,3 +41,4 @@ The following tables depend on yc_mdb_redis_clusters:
 |auth_sentinel|`bool`|
 |disk_encryption_key_id|`utf8`|
 |is_ha|`bool`|
+|maintenance_windows|`json`|

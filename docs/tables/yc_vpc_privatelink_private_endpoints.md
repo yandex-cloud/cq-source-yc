@@ -5,6 +5,7 @@ This table shows data for VPC Private Endpoints.
 https://yandex.cloud/ru/docs/vpc/privatelink/api-ref/grpc/PrivateEndpoint/list#yandex.cloud.vpc.v1.privatelink.PrivateEndpoint
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

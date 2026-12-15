@@ -1,10 +1,13 @@
+GO ?= go
+export GO
+
 .PHONY: test
 test:
-	go test -timeout 3m ./...
+	$(GO) test -timeout 3m ./...
 
 .PHONY: build
 build:
-	go build -o yc main.go
+	$(GO) build -o yc main.go
 
 .PHONY: gen-docs
 gen-docs: build
@@ -17,19 +20,19 @@ gen-docs: build
 	cloudquery --no-log-file tables --format markdown --output-dir docs test/config.yaml
 	mv docs/yc docs/tables
 
-.PHONY: lint
-lint:
-	@golangci-lint run --timeout 10m
-
 .PHONY: gen-datalens
 gen-datalens:
 	curl -sSfL https://api.datalens.tech/json/ -o client/yc/datalens/openapi.json
-	cd client/yc/datalens && go run ./gen
+	cd client/yc/datalens && $(GO) run ./gen
 
 # All gen targets
 .PHONY: gen
 gen: gen-docs gen-datalens
 
+.PHONY: lint
+lint:
+	@golangci-lint run --timeout 10m
+
 .PHONY: update-deps
 update-deps:
-	go get -u -t ./...
+	$(GO) get -u -t ./...

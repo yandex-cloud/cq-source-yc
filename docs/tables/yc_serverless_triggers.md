@@ -5,6 +5,7 @@ This table shows data for YC Serverless Triggers.
 https://yandex.cloud/docs/functions/triggers/api-ref/grpc/Trigger/list#yandex.cloud.serverless.triggers.v1.Trigger
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

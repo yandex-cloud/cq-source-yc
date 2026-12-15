@@ -5,6 +5,7 @@ This table shows data for YC AI Datasets.
 https://yandex.cloud/docs/foundation-models/dataset/api-ref/grpc/Dataset/list#yandex.cloud.ai.dataset.v1.DatasetInfo
 
 The primary key for this table is **dataset_id**.
+The following field is used to calculate the value of `_cq_id`: **dataset_id**.
 
 ## Columns
 

@@ -5,6 +5,7 @@ This table shows data for YC Baremetal Public Subnets.
 https://yandex.cloud/docs/baremetal/api-ref/grpc/PublicSubnet/list#yandex.cloud.baremetal.v2.PublicSubnet
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

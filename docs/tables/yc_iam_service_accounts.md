@@ -5,7 +5,7 @@ This table shows data for YC IAM Service Accounts.
 https://cloud.yandex.ru/docs/iam/api-ref/grpc/service_account_service#ServiceAccount1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_iam_service_accounts:

@@ -5,6 +5,7 @@ This table shows data for YC CDN Resources.
 https://cloud.yandex.ru/docs/cdn/api-ref/grpc/resource_service#Resource1
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

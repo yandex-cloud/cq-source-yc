@@ -5,7 +5,7 @@ This table shows data for YC Managed Service for Mongodb Hosts.
 https://cloud.yandex.ru/docs/managed-mongodb/api-ref/grpc/cluster_service#Host
 
 The composite primary key for this table is (**name**, **cluster_id**).
-
+The following fields are used to calculate the value of `_cq_id`: (**name**, **cluster_id**).
 ## Relations
 
 This table depends on [yc_mdb_mongodb_clusters](yc_mdb_mongodb_clusters.md).

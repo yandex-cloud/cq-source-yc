@@ -5,7 +5,7 @@ This table shows data for YC Access Bindings Lockbox Secrets.
 https://cloud.yandex.ru/docs/lockbox/api-ref/grpc/secret_service#AccessBinding
 
 The composite primary key for this table is (**id**, **role_id**, **subject**).
-
+The following fields are used to calculate the value of `_cq_id`: (**id**, **role_id**, **subject**).
 ## Relations
 
 This table depends on [yc_lockbox_secrets](yc_lockbox_secrets.md).
@@ -19,3 +19,4 @@ This table depends on [yc_lockbox_secrets](yc_lockbox_secrets.md).
 |id (PK)|`utf8`|
 |role_id (PK)|`utf8`|
 |subject (PK)|`json`|
+|cel_expression|`utf8`|

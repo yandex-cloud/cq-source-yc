@@ -5,6 +5,7 @@ This table shows data for YC DataLens Reports.
 DataLens entries with scope=report. https://yandex.cloud/ru/docs/datalens/operations/api-start
 
 The primary key for this table is **entry_id**.
+The following field is used to calculate the value of `_cq_id`: **entry_id**.
 
 ## Columns
 

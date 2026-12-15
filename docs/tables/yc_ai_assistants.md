@@ -5,6 +5,7 @@ This table shows data for YC AI Assistants.
 https://yandex.cloud/docs/foundation-models/assistants/api-ref/grpc/Assistant/list#yandex.cloud.ai.assistants.v1.Assistant
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

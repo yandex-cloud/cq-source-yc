@@ -5,6 +5,7 @@ This table shows data for YC Access Policy Bindings for Organizations.
 https://yandex.cloud/docs/iam/concepts/access-control/#access-policies
 
 The composite primary key for this table is (**id**, **access_policy_template_id**).
+The following fields are used to calculate the value of `_cq_id`: (**id**, **access_policy_template_id**).
 
 ## Columns
 

@@ -3,7 +3,7 @@
 This table shows data for YC Access Bindings Container Registry Registries.
 
 The composite primary key for this table is (**id**, **role_id**, **subject**).
-
+The following fields are used to calculate the value of `_cq_id`: (**id**, **role_id**, **subject**).
 ## Relations
 
 This table depends on [yc_containerregistry_registries](yc_containerregistry_registries.md).
@@ -17,3 +17,4 @@ This table depends on [yc_containerregistry_registries](yc_containerregistry_reg
 |id (PK)|`utf8`|
 |role_id (PK)|`utf8`|
 |subject (PK)|`json`|
+|cel_expression|`utf8`|

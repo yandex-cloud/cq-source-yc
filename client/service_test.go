@@ -33,6 +33,7 @@ var serviceIDs = map[Service]string{
 	ServiceCDN:                   "cdn",
 	ServiceCIC:                   "cic",
 	ServiceCloudRegistry:         "cloud-registry",
+	ServiceCloudRouter:           "cloudrouter",
 	ServiceCompute:               "compute",
 	ServiceContainerRegistry:     "container-registry",
 	ServiceDataLens:              "datalens",

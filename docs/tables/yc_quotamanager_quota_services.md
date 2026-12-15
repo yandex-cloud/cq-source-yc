@@ -5,6 +5,7 @@ This table shows data for YC Quota Manager Quota Services.
 https://yandex.cloud/ru/docs/quota-manager/api-ref/grpc/QuotaLimit/listServices#yandex.cloud.quotamanager.v1.Service
 
 The composite primary key for this table is (**id**, **resource_type**).
+The following fields are used to calculate the value of `_cq_id`: (**id**, **resource_type**).
 
 ## Columns
 

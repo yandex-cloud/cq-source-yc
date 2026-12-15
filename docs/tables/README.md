@@ -37,6 +37,7 @@
   - [yc_cloudregistry_artifacts](yc_cloudregistry_artifacts.md)
   - [yc_cloudregistry_ip_permissions](yc_cloudregistry_ip_permissions.md)
   - [yc_cloudregistry_lifecycle_policies](yc_cloudregistry_lifecycle_policies.md)
+- [yc_cloudrouter_routing_instances](yc_cloudrouter_routing_instances.md)
 - [yc_compute_disks](yc_compute_disks.md)
   - [yc_compute_disks_images](yc_compute_disks_images.md)
 - [yc_compute_images](yc_compute_images.md)

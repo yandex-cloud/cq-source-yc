@@ -5,7 +5,7 @@ This table shows data for YC Container Registry Registries.
 https://cloud.yandex.ru/docs/container-registry/api-ref/grpc/registry_service#Registry1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_containerregistry_registries:

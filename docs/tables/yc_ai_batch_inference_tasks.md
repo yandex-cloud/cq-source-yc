@@ -5,6 +5,7 @@ This table shows data for YC AI Batch Inference Tasks.
 https://yandex.cloud/docs/foundation-models/batch/api-ref/grpc/BatchInference/list#yandex.cloud.ai.batch_inference.v1.BatchInferenceTask
 
 The primary key for this table is **task_id**.
+The following field is used to calculate the value of `_cq_id`: **task_id**.
 
 ## Columns
 

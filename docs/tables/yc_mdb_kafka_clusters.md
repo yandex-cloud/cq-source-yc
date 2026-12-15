@@ -5,7 +5,7 @@ This table shows data for YC Managed Service for Kafka Clusters.
 https://cloud.yandex.ru/docs/managed-kafka/api-ref/grpc/cluster_service#Cluster1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_mdb_kafka_clusters:
@@ -37,5 +37,7 @@ The following tables depend on yc_mdb_kafka_clusters:
 |deletion_protection|`bool`|
 |maintenance_window|`json`|
 |planned_operation|`json`|
+|is_ha|`bool`|
 |kafka_ui|`json`|
 |disk_encryption_key_id|`utf8`|
+|maintenance_windows|`json`|

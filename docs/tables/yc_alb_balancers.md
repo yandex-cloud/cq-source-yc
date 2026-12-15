@@ -5,6 +5,7 @@ This table shows data for YC Application Load Balancer Balancers.
 https://cloud.yandex.ru/docs/application-load-balancer/api-ref/grpc/load_balancer_service#LoadBalancer1
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

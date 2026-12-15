@@ -5,7 +5,7 @@ This table shows data for YC Trino Clusters.
 https://yandex.cloud/docs/managed-trino/api-ref/grpc/Cluster/list#yandex.cloud.trino.v1.Cluster
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_trino_clusters:
@@ -35,3 +35,4 @@ The following tables depend on yc_trino_clusters:
 |coordinator_url|`utf8`|
 |maintenance_window|`json`|
 |planned_operation|`json`|
+|maintenance_windows|`json`|

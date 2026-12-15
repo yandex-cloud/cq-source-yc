@@ -5,6 +5,7 @@ This table shows data for YC Serverless Eventrouter Buses.
 https://yandex.cloud/docs/serverless-integrations/eventrouter/api-ref/grpc/Bus/list#yandex.cloud.serverless.eventrouter.v1.Bus
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

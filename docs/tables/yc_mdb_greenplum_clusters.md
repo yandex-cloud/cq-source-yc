@@ -5,7 +5,7 @@ This table shows data for YC Managed Service for Greenplum Clusters.
 https://cloud.yandex.ru/docs/managed-greenplum/api-ref/grpc/cluster_service#Cluster1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_mdb_greenplum_clusters:
@@ -47,3 +47,5 @@ The following tables depend on yc_mdb_greenplum_clusters:
 |segment_host_group_ids|`list<item: utf8, nullable>`|
 |service_account_id|`utf8`|
 |logging|`json`|
+|is_ha|`bool`|
+|maintenance_windows|`json`|

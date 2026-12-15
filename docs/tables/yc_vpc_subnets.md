@@ -5,7 +5,7 @@ This table shows data for YC VPC Subnets.
 https://cloud.yandex.ru/docs/vpc/api-ref/grpc/subnet_service#Subnet1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_vpc_subnets:

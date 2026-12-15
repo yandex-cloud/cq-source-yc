@@ -5,7 +5,7 @@ This table shows data for YC Managed Service for Opensearch Auth Settings.
 https://cloud.yandex.ru/docs/managed-opensearch/api-ref/grpc/cluster_service#AuthSettings
 
 The primary key for this table is **cluster_id**.
-
+The following field is used to calculate the value of `_cq_id`: **cluster_id**.
 ## Relations
 
 This table depends on [yc_mdb_opensearch_clusters](yc_mdb_opensearch_clusters.md).

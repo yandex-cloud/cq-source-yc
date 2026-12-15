@@ -92,6 +92,7 @@
   "docs/tables/yc_cloudregistry_ip_permissions.md":"security/cloudquery/cq-source-yc/docs/tables/yc_cloudregistry_ip_permissions.md",
   "docs/tables/yc_cloudregistry_lifecycle_policies.md":"security/cloudquery/cq-source-yc/docs/tables/yc_cloudregistry_lifecycle_policies.md",
   "docs/tables/yc_cloudregistry_registries.md":"security/cloudquery/cq-source-yc/docs/tables/yc_cloudregistry_registries.md",
+  "docs/tables/yc_cloudrouter_routing_instances.md":"security/cloudquery/cq-source-yc/docs/tables/yc_cloudrouter_routing_instances.md",
   "docs/tables/yc_compute_disks.md":"security/cloudquery/cq-source-yc/docs/tables/yc_compute_disks.md",
   "docs/tables/yc_compute_disks_images.md":"security/cloudquery/cq-source-yc/docs/tables/yc_compute_disks_images.md",
   "docs/tables/yc_compute_images.md":"security/cloudquery/cq-source-yc/docs/tables/yc_compute_images.md",

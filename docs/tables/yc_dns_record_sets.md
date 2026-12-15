@@ -5,7 +5,7 @@ This table shows data for YC DNS Record Sets.
 https://cloud.yandex.ru/docs/dns/api-ref/grpc/dns_zone_service#RecordSet1
 
 The composite primary key for this table is (**zone_id**, **name**, **type**).
-
+The following fields are used to calculate the value of `_cq_id`: (**zone_id**, **name**, **type**).
 ## Relations
 
 This table depends on [yc_dns_zones](yc_dns_zones.md).

@@ -5,6 +5,7 @@ This table shows data for YC VPC Route Tables.
 https://cloud.yandex.ru/docs/vpc/api-ref/grpc/route_table_service#RouteTable1
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

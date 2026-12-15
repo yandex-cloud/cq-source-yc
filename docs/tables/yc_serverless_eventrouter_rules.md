@@ -5,6 +5,7 @@ This table shows data for YC Serverless Eventrouter Rules.
 https://yandex.cloud/docs/serverless-integrations/eventrouter/api-ref/grpc/Rule/list#yandex.cloud.serverless.eventrouter.v1.Rule
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

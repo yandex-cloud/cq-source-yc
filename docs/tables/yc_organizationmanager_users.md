@@ -5,6 +5,7 @@ This table shows data for YC Cloud Organization Users.
 https://cloud.yandex.ru/docs/organization/api-ref/grpc/user_service#OrganizationUser
 
 The primary key for this table is **subject_claims_sub**.
+The following field is used to calculate the value of `_cq_id`: **subject_claims_sub**.
 
 ## Columns
 

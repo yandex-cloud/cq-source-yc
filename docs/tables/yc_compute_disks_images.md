@@ -6,7 +6,7 @@ This table is exact copy of [yc_compute_images](yc_compute_images.md), but conta
 https://cloud.yandex.ru/docs/compute/api-ref/grpc/image_service#Image2
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 This table depends on [yc_compute_disks](yc_compute_disks.md).

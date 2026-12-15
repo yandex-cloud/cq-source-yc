@@ -5,6 +5,7 @@ This table shows data for YC AI Files.
 https://yandex.cloud/docs/foundation-models/assistants/api-ref/grpc/Files/list#yandex.cloud.ai.files.v1.File
 
 The primary key for this table is **id**.
+The following field is used to calculate the value of `_cq_id`: **id**.
 
 ## Columns
 

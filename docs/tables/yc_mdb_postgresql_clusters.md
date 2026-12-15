@@ -5,7 +5,7 @@ This table shows data for YC Managed Service for Postgresql Clusters.
 https://cloud.yandex.ru/docs/managed-postgresql/api-ref/grpc/cluster_service#Cluster1
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_mdb_postgresql_clusters:
@@ -38,3 +38,5 @@ The following tables depend on yc_mdb_postgresql_clusters:
 |deletion_protection|`bool`|
 |host_group_ids|`list<item: utf8, nullable>`|
 |disk_encryption_key_id|`utf8`|
+|maintenance_windows|`json`|
+|is_ha|`bool`|

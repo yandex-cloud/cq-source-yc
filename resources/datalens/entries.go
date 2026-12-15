@@ -30,8 +30,9 @@ func fetchEntries(scope datalens.EntryScope) schema.TableResolver {
 
 		pageSize := 200 // API maximum
 		includeAll := true
+		argScope := datalens.GetEntriesV2ArgsScope(scope)
 		args := datalens.GetEntriesV2Args{
-			Scope:                  &scope,
+			Scope:                  &argScope,
 			PageSize:               &pageSize,
 			IncludeData:            &includeAll,
 			IncludeLinks:           &includeAll,

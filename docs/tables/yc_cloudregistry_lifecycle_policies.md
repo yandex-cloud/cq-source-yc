@@ -5,7 +5,7 @@ This table shows data for YC Registry Lifecycle Policies.
 https://yandex.cloud/ru/docs/cloud-registry/api-ref/grpc/LifecyclePolicy/list#yandex.cloud.cloudregistry.v1.LifecyclePolicy
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 This table depends on [yc_cloudregistry_registries](yc_cloudregistry_registries.md).

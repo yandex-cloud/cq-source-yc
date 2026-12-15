@@ -5,7 +5,7 @@ This table shows data for YC Cloud Organization Groups.
 https://yandex.cloud/ru/docs/organization/api-ref/grpc/Group/list#yandex.cloud.organizationmanager.v1.Group
 
 The primary key for this table is **id**.
-
+The following field is used to calculate the value of `_cq_id`: **id**.
 ## Relations
 
 The following tables depend on yc_organizationmanager_groups:

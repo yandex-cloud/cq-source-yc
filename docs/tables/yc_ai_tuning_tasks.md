@@ -5,6 +5,7 @@ This table shows data for YC AI Tuning Tasks.
 https://yandex.cloud/docs/foundation-models/tuning/api-ref/grpc/Tuning/list#yandex.cloud.ai.tuning.v1.TuningTask
 
 The primary key for this table is **task_id**.
+The following field is used to calculate the value of `_cq_id`: **task_id**.
 
 ## Columns
 
