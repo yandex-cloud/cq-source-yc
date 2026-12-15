@@ -22,11 +22,6 @@ import (
 // them come from go-sdk constants, so a dependency bump that renames one would
 // otherwise quietly change which tables we sync.
 var serviceIDs = map[Service]string{
-	ServiceAIAssistants:          "ai-assistants",
-	ServiceAIBatchInference:      "ai-foundation-models",
-	ServiceAIDatasets:            "fomo-dataset",
-	ServiceAIFiles:               "ai-files",
-	ServiceAITuning:              "fomo-tuning",
 	ServiceALB:                   "alb",
 	ServiceAuditTrails:           "audittrails",
 	ServiceBaremetal:             "baremetal",

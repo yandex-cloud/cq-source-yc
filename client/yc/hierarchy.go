@@ -155,7 +155,11 @@ func bfs(ctx context.Context, sdk *ycsdk.SDK, logger zerolog.Logger, init []Reso
 			if err := it.Error(); err != nil {
 				switch status.Code(err) {
 				case codes.FailedPrecondition:
-					logger.Warn().Str("id", item.Cloud).Err(err).Msg("Failed to list clouds in organization")
+					// "Organization '…' was not found": typically an organization
+					// of the spec that is gone. Nothing of it can be synced, and
+					// its own tables would fail on every sync, so drop it.
+					logger.Warn().Str("id", item.Organization).Err(err).Msg("Skipping organization: failed to list its clouds")
+					items = slices.DeleteFunc(items, func(i ResourceHierarchyItem) bool { return i == item })
 					continue
 				default: // do not ignore other errors
 				}

@@ -59,19 +59,11 @@ const (
 	ServiceVPC                   = Service(ycsdk.VpcServiceID)
 	ServiceYDB                   = Service(ycsdk.YDBServiceID)
 
-	// ServiceAIBatchInference has no endpoint id of its own: batch inference is
-	// served by the Foundation Models installation, so key it on that endpoint.
-	ServiceAIBatchInference = Service(ycsdk.AIFM)
-
-	// Interconnect and these AI services are reached over the v2 SDK, which
-	// resolves endpoints by proto package rather than by named constant, so
-	// there is nothing to borrow.
-	ServiceAIAssistants Service = "ai-assistants"
-	ServiceAIDatasets   Service = "fomo-dataset"
-	ServiceAIFiles      Service = "ai-files"
-	ServiceAITuning     Service = "fomo-tuning"
-	ServiceCIC          Service = "cic"
-	ServiceCloudRouter  Service = "cloudrouter"
+	// Interconnect is reached over the v2 SDK, which resolves endpoints by
+	// proto package rather than by named constant, so there is nothing to
+	// borrow.
+	ServiceCIC         Service = "cic"
+	ServiceCloudRouter Service = "cloudrouter"
 
 	// ServiceDataLens is not a gRPC service and so never appears in discovery.
 	// Its availability is pinned to the region instead, see serviceAvailable.

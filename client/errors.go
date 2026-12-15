@@ -28,7 +28,7 @@ var expectedCodes = map[codes.Code]string{
 // since the text of the error is unique to every request (its request ids).
 // Every other error, e.g. Unavailable or an error of ours, is raised.
 func ClassifyError(ctx context.Context, err error, event schema.ErrorEvent) bool {
-	code, ok := expectedCode(err)
+	code, ok := ExpectedCode(err)
 	if !ok {
 		return false
 	}
@@ -49,11 +49,11 @@ func ClassifyError(ctx context.Context, err error, event schema.ErrorEvent) bool
 	return true
 }
 
-// expectedCode returns the code of err if it is expected. A joined error, e.g.
+// ExpectedCode returns the code of err if it is expected. A joined error, e.g.
 // of the quotas of every service of a cloud, is expected only if all of its
 // errors are, and then has the code of the first one: status.Code would look
 // at the first one only.
-func expectedCode(err error) (codes.Code, bool) {
+func ExpectedCode(err error) (codes.Code, bool) {
 	for e := err; e != nil; e = errors.Unwrap(e) {
 		if joined, ok := e.(interface{ Unwrap() []error }); ok {
 			errs := joined.Unwrap()
@@ -61,11 +61,11 @@ func expectedCode(err error) (codes.Code, bool) {
 				return codes.OK, false
 			}
 			for _, err := range errs[1:] {
-				if _, ok := expectedCode(err); !ok {
+				if _, ok := ExpectedCode(err); !ok {
 					return codes.OK, false
 				}
 			}
-			return expectedCode(errs[0])
+			return ExpectedCode(errs[0])
 		}
 	}
 	code := status.Code(err)

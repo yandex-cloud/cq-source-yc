@@ -51,10 +51,7 @@ func Build(ctx context.Context, logger zerolog.Logger, cfg Config) (*ycsdk.SDK, 
 	}
 
 	if cfg.MaxRetries > 0 {
-		o, err := retry.RetryDialOption(
-			retry.WithRetries(retry.DefaultNameConfig(), cfg.MaxRetries),
-			retry.WithRetryableStatusCodes(retry.DefaultNameConfig(), codes.ResourceExhausted, codes.Unavailable),
-		)
+		o, err := retryDialOption(cfg.MaxRetries)
 		if err != nil {
 			return nil, nil, fmt.Errorf("failed to create retry option: %w", err)
 		}
@@ -96,6 +93,24 @@ func Build(ctx context.Context, logger zerolog.Logger, cfg Config) (*ycsdk.SDK, 
 	}
 
 	return sdk, sdkv2, nil
+}
+
+// retryDialOption retries every call up to maxRetries times, on Unavailable
+// (a dropped connection, a service restarting or shedding load) and
+// ResourceExhausted ("Concurrent RPC limit exceeded").
+//
+// The throttling is "persistent": a channel stops retrying after some 50
+// failures in a row rather than the 3 of the default. All the calls to a
+// service share its channel, hundreds at a time, so with the default a dropped
+// connection or a busy service failed dozens of calls at once and only the
+// first few were retried.
+func retryDialOption(maxRetries int) (grpc.DialOption, error) {
+	return retry.RetryDialOption(
+		// attempts, the first one included
+		retry.WithRetries(retry.DefaultNameConfig(), maxRetries+1),
+		retry.WithRetryableStatusCodes(retry.DefaultNameConfig(), codes.ResourceExhausted, codes.Unavailable),
+		retry.WithThrottlingMode(retry.ThrottlingModePersistent),
+	)
 }
 
 func iamKeyFromJSONContent(content string) (*iamkey.Key, error) {

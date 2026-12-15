@@ -9,7 +9,7 @@ import (
 
 var (
 	primaryKeyNameClusterIdTransformer = transformers.WithPrimaryKeys("Name", "ClusterId")
-	clusterIdResolver                  = schema.ParentColumnResolver("Id")
+	clusterIdResolver                  = schema.ParentColumnResolver("id")
 	clusterIdColumn                    = schema.Column{
 		Name:       "cluster_id",
 		Type:       arrow.BinaryTypes.String,
